@@ -1,5 +1,6 @@
 
 import './App.css'
+import CounterDashboard from './partice/CounterDashboard'
 import Parent from './partice/Parent'
 
 function App() {
@@ -8,7 +9,7 @@ function App() {
   return (
     
       <>
-      <Parent></Parent>
+      <CounterDashboard></CounterDashboard>
       </>
   )
 }
